@@ -1,0 +1,77 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc); /* Gradient background */
+}
+
+.wrapper {
+  width: 80vmin;
+  max-width: 500px;
+  padding: 40px 30px;
+  background: rgba(255, 255, 255, 0.1); /* Glass effect */
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  color: #fff;
+  animation: popIn 0.8s ease;
+}
+
+span {
+  display: block;
+  font-size: 80px;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 18px;
+  color: #f1f1f1;
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 20px 0;
+  opacity: 0;
+  transition: opacity 1.5s ease;
+}
+
+.fade {
+  opacity: 1;
+}
+
+button {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  border: none;
+  padding: 12px 28px;
+  font-size: 18px;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Smooth entry animation */
+@keyframes popIn {
+  from {
+    transform: scale(0.8) translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
